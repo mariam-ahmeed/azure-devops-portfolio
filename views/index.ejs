@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariam Ahmed Soude - Junior DevOps Engineer</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <%- include('partials/header') %>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <img src="/images/profile.jpg" alt="Mariam Ahmed Soude" class="profile-img">
+            <h1>Mariam Ahmed Soude</h1>
+            <h2>Junior DevOps Engineer</h2>
+            <p class="tagline">Cloud Infrastructure | CI/CD Pipelines | Kubernetes | Azure/AWS</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="#contact" class="btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><strong>Passionate DevOps Engineer</strong> with hands-on experience in cloud infrastructure, containerization, and CI/CD pipelines. Successfully deployed production applications to Azure Web Apps and mastered infrastructure automation.</p>
+                    <p>Currently working with <strong>Azure Web Apps, Docker, GitHub Actions</strong>, and building scalable cloud-native solutions.</p>
+                </div>
+                <div class="skills-preview">
+                    <h3>Core Skills</h3>
+                    <div class="skills-grid">
+                        <span><i class="fab fa-azure"></i> Azure</span>
+                        <span><i class="fab fa-docker"></i> Docker</span>
+                        <span><i class="fas fa-cloud"></i> AWS</span>
+                        <span><i class="fas fa-code-branch"></i> Git</span>
+                        <span><i class="fab fa-github"></i> GitHub Actions</span>
+                        <span><i class="fas fa-server"></i> Linux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3><i class="fab fa-azure"></i> Azure E-commerce Deployment</h3>
+                    <p>Successfully deployed Node.js e-commerce app to Azure Web Apps using ZIP deployment. Resource Group: rg-ecommerce-prod</p>
+                    <div class="project-links">
+                        <a href="http://my-ecom-app-123456.azurewebsites.net" target="_blank">Live Demo</a>
+                        <span>Status: <span class="status-success">✅ Live</span></span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3><i class="fas fa-cubes"></i> Dockerized Portfolio</h3>
+                    <p>Containerized personal portfolio with multi-stage Docker build for production deployment</p>
+                    <div class="project-tech">
+                        <span>Docker</span> <span>Node.js</span> <span>Multi-stage</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3><i class="fas fa-robot"></i> CI/CD Pipeline</h3>
+                    <p>Automated deployment pipeline using GitHub Actions and Azure CLI for zero-downtime deployments</p>
+                    <div class="project-links">
+                        <a href="#">View Pipeline</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deployment Status -->
+    <section class="deployment-status">
+        <div class="container">
+            <h2>Live Deployment Status</h2>
+            <div class="status-grid">
+                <div class="status-card success">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Azure Web App</h3>
+                    <p>my-ecom-app-123456.azurewebsites.net</p>
+                    <span class="status-live">RuntimeSuccessful</span>
+                </div>
+                <div class="status-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h3>Deployment Time</h3>
+                    <p>51 seconds</p>
+                    <span class="status-fast">Lightning Fast</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Ready to build scalable cloud infrastructure together?</p>
+                    <div class="contact-links">
+                        <a href="mailto:mariam.a.soude@gmail.com"><i class="fas fa-envelope"></i> mariam.a.soude@gmail.com</a>
+                        <a href="https://linkedin.com/in/mariam-soude" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://github.com/yourusername" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <%- include('partials/footer') %>
+    <script src="/js/main.js"></script>
+</body>
+</html>
